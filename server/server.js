@@ -50,3 +50,4 @@ app.listen(PORT, ()=>{
 //http://localhost:5000/api/company/register
 //https://job-portal-server-delta-sable.vercel.app/
 //Frontend: npm run dev Backend: npm run start
+//https://job-platform-iota-two.vercel.app/
